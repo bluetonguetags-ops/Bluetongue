@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Tongue Test & Tag</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #4aa3ff, #0047b3);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 20px;
+        }
+
+        header img {
+            width: 180px;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 1.3rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px 20px;
+            margin: 40px auto;
+            max-width: 900px;
+            border-radius: 15px;
+            backdrop-filter: blur(6px);
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        p, li {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li::before {
+            content: "✔ ";
+            color: #00e1ff;
+        }
+
+        .contact-box {
+            background: #003d99;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px auto;
+            max-width: 700px;
+        }
+
+        .contact-box a {
+            color: #00e1ff;
+            font-weight: bold;
+            text-decoration: none;
+            font-size: 1.3rem;
+        }
+
+        footer {
+            margin: 40px 0 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src=""C:\Users\healy\OneDrive\Documents\LUKE\Blue Tongue\website 2\logo.png"" alt="Blue Tongue Test & Tag Logo" />
+        <h1>Blue Tongue Test & Tag</h1>
+        <div class="tagline">Reliable • Certified • Safety-Focused</div>
+    </header>
+
+    <section>
+        <h2>Our Services</h2>
+        <p>We provide professional electrical test and tag services for homes, workshops, offices, construction sites, and all types of workplaces. Safety and compliance are our top priorities.</p>
+
+        <ul>
+            <li>Electrical appliance testing & tagging</li>
+            <li>On-site workplace compliance testing</li>
+            <li>RCD & safety switch testing</li>
+            <li>Lead & cord inspection</li>
+            <li>Tool, machinery & equipment checks</li>
+            <li>Scheduled testing programs</li>
+            <li>Onsite repairs (if applicable)</li>
+        </ul>
+    </section>
+
+    <section class="contact-box">
+        <h2>Contact Us</h2>
+        <p>For bookings or enquiries:</p>
+        <p><strong>Phone:</strong> <a href="tel:0401 230 467">0401 230 467</a></p>
+        <p><strong>Email:</strong> <a href="mailto:bluetonguetags@gmail.com">bluetonguetags@gmail.com</a></p>
+    </section>
+
+    <footer>
+        © 2025 Blue Tongue Test & Tag — Electrical Safety Specialists
+    </footer>
+
+</body>
+</html>
